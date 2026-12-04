@@ -47,8 +47,7 @@ Para trocar as fontes, edite a lista `FEEDS` no topo do arquivo.
 
 ## Como a IA foi usada no desenvolvimento
 
-[Descreva com suas palavras o que a IA gerou, o que você revisou e o que mudou. Só mantenha exemplos que tenham acontecido de verdade.]
-
+Desenvolvi o projeto com IA como apoio pontual. Usei para tirar dúvidas sobre a biblioteca feedparser e para revisar tratamento de erros. A escolha dos temas, a estrutura do briefing e as regras de classificação foram definidas por mim, com base em manchetes que li. Testei com feeds reais e identifiquei problema com a palavra-chave nessa versão beta, deixando ele identificado. 
 ## Stack
 
 Python, feedparser, SDK da Anthropic.
